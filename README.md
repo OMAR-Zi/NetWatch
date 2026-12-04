@@ -1,10 +1,9 @@
 # NetWatch
 
-NetWatch is a Java 17 and JavaFX distributed network monitoring application. UDP carries agent heartbeats and TCP carries reliable commands. The project is implemented incrementally, one development phase at a time.
-
+NetWatch is a Java 17 and JavaFX distributed network monitoring application. UDP carries agent heartbeats and TCP carries reliable commands.
 ## Current state
 
-Phases 1–5 are complete. The application includes a JavaFX dashboard, independent UDP/TCP server, simulated monitoring agents, integration tests, offline detection, reconnection, and stop/restart support.
+The application includes a JavaFX dashboard, independent UDP/TCP server, simulated monitoring agents, integration tests, offline detection, reconnection, and stop/restart support.
 
 ## Overview
 
@@ -168,7 +167,3 @@ mvn clean test
 ```
 
 Tests cover server UDP registration, TCP commands, multiple agents, agent heartbeats and TCP status, offline detection, reconnection, restart, and shutdown behavior.
-
-## Repository hygiene
-
-Generated output, IDE settings, compiled classes, and Maven artifacts are excluded through `.gitignore`. Do not commit `target/`, `.vscode/`, or IDE-specific project files.
